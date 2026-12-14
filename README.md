@@ -87,6 +87,12 @@ flowchart LR
  E --> F[Atomic room swap]
 ```
 
+### [PrepNexus — Interactive DSA Learning Platform](https://github.com/kkundantech/DSANexus)
+
+20+ learning topics, animated algorithm visualizations, AI-assisted C++17 analysis using Gemini, Monaco Editor and Piston API.
+
+`React` `Vite` `Gemini API` `Monaco Editor`
+
 ## 03 / Technology arsenal
 
 <img src="./assets/engineering-lab.svg" width="100%" alt="Animated conceptual engineering system map showing frontend, backend, databases and deployment" />
@@ -100,7 +106,7 @@ flowchart LR
 
 | Area | Technologies |
 | --- | --- |
-| Languages | JavaScript, Python |
+| Languages | C++, Java, JavaScript, Python |
 | Frontend | React, Vite, React Router |
 | Backend | Node.js, Express, Django, Django REST Framework |
 | Data | MongoDB, Mongoose, PostgreSQL, Redis |
@@ -114,6 +120,28 @@ flowchart LR
 [![DSA practice](https://img.shields.io/badge/DSA-Practice-0891b2?style=flat-square&logo=github)](https://github.com/kkundantech/DSA) [![LeetCode solutions](https://img.shields.io/badge/LeetCode-Solutions-f59e0b?style=flat-square&logo=leetcode)](https://github.com/kkundantech/Leetcode-solution-Daily) [![NeetCode](https://img.shields.io/badge/NeetCode-Submissions-6366f1?style=flat-square)](https://github.com/kkundantech/neetcode-submissions)
 
 Explore my [DSA repository](https://github.com/kkundantech/DSA), [LeetCode solutions](https://github.com/kkundantech/Leetcode-solution-Daily) and [NeetCode submissions](https://github.com/kkundantech/neetcode-submissions).
+
+### Coding achievements
+
+- [450+ DSA problems across GFG, NeetCode, HackerRank and LeetCode](https://leetcode.com/u/kundanpandit/) (self-reported across platforms)
+- [3+ full-stack applications built and deployed](https://github.com/kkundantech?tab=repositories) (resume-reported)
+
+[![LeetCode statistics](https://leetcard.jacoblin.cool/kundanpandit?theme=dark&font=Fira%20Code)](https://leetcode.com/u/kundanpandit/)
+
+### Mission credentials
+
+| Credential | Issuer | Evidence |
+| --- | --- | --- |
+| OCI 2025 Networking Professional | Oracle | [Certificate](https://drive.google.com/file/d/1R1KAie67mRjnuBIHTNdhMasvAu0yrX8G/view?usp=sharing) |
+| OCI 2025 DevOps Professional | Oracle | [Certificate](https://drive.google.com/file/d/1qgEQA1SWtc1gW9g1GQGJ_4TWJLdH-zt4/view?usp=sharing) |
+| Oracle Database@AWS Certified Architect Professional | Oracle | [Certificate](https://drive.google.com/file/d/1w78wcL7HwDJsEFlGaa0hYLP2efz6DqLT/view?usp=sharing) |
+| Introduction to Front-End Development | Meta | [Certificate](https://drive.google.com/file/d/1g415AkzYx-ekBMmlN5yqwKgoNCPPtDzH/view?usp=sharing) |
+| Introduction to Back-End Development | Meta | [Certificate](https://drive.google.com/file/d/1yMw9zDdWYH_Fr2G1Kzr1cDQbhLfZ73/view?usp=sharing) |
+| Data Structures & Algorithms with C++ | Cipher School | [Training certificate](https://drive.google.com/file/d/1Ffj620fmdNYhBh-o8xdHq88mJxrSgCjP/view?usp=sharing) |
+
+[Oracle OCI DevOps achievement badge](https://drive.google.com/file/d/1ybOA-9S1Hn6CNsJzshA7txPBXbFWnWeE/view?usp=sharing)
+
+Credential links are supplied in my resume.
 
 ## 05 / Developer telemetry
 
@@ -164,6 +192,9 @@ Explore my [DSA repository](https://github.com/kkundantech/DSA), [LeetCode solut
 Learning roadmap: deepen backend system design, practice graph algorithms and concurrency, improve automated testing, and explore cloud deployment and CI/CD.
 
 ## 08 / Establish connection
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/kundan-chaubey/) [![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/kundanpandit/)
+
 
 [Portfolio source repository](https://github.com/kkundantech/Portfolio-kundan) · [Coding solutions](https://github.com/kkundantech/Leetcode-solution-Daily)
 
