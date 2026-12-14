@@ -126,7 +126,6 @@ Explore my [DSA repository](https://github.com/kkundantech/DSA), [LeetCode solut
 - [450+ DSA problems across GFG, NeetCode, HackerRank and LeetCode](https://leetcode.com/u/kundanpandit/) (self-reported across platforms)
 - [3+ full-stack applications built and deployed](https://github.com/kkundantech?tab=repositories) (resume-reported)
 
-[![LeetCode statistics](https://leetcard.jacoblin.cool/kundanpandit?theme=dark&font=Fira%20Code)](https://leetcode.com/u/kundanpandit/)
 
 ### Mission credentials
 
