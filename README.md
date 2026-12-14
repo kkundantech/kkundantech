@@ -11,11 +11,11 @@ B.Tech Computer Science & Engineering · Lovely Professional University
 [![Open to work](https://img.shields.io/badge/Open%20to%20work-Software%20Engineering-0d9488?style=flat-square)](mailto:mrkundankumar03@gmail.com)
 [![Email](https://img.shields.io/badge/Contact-Email-334155?style=flat-square)](mailto:mrkundankumar03@gmail.com)
 
-[Projects](#02--featured-engineering-work) · [Stack](#03--technology-stack) · [Algorithms](#04--algorithms--problem-solving) · [Activity](#05--developer-analytics) · [Contact](#07--lets-connect)
+[Projects](#02--project-galaxy) · [Stack](#03--technology-arsenal) · [Algorithms](#04--algorithm-lab) · [Activity](#05--developer-telemetry) · [Contact](#08--establish-connection)
 
 </div>
 
-## 01 / Engineering profile
+## 01 / Mission control
 
 I build full-stack applications with an emphasis on backend architecture, data integrity, practical algorithms and repeatable deployment. I'm open to entry-level software engineering roles.
 
@@ -25,7 +25,7 @@ I build full-stack applications with an emphasis on backend architecture, data i
 | REST APIs & authentication | InternMatch |
 | Caching & container orchestration | CodeDrop |
 
-## 02 / Featured engineering work
+## 02 / Project galaxy
 
 <img src="./assets/project-showcase.svg" width="100%" alt="Four featured projects: HostelSwap MERN, InternMatch, CodeDrop and HostelSwap Django" />
 
@@ -87,7 +87,7 @@ flowchart LR
  E --> F[Atomic room swap]
 ```
 
-## 03 / Technology stack
+## 03 / Technology arsenal
 
 <img src="./assets/engineering-lab.svg" width="100%" alt="Animated conceptual engineering system map showing frontend, backend, databases and deployment" />
 
@@ -107,13 +107,15 @@ flowchart LR
 | Delivery | Docker, Docker Compose, Nginx, Git, GitHub Actions |
 | Engineering | REST APIs, authentication, graph algorithms, transaction design, automated testing |
 
-## 04 / Algorithms & problem solving
+## 04 / Algorithm lab
+
+<img src="./assets/coding-astronaut.svg" width="100%" alt="Floating astronaut coding on a laptop" />
 
 [![DSA practice](https://img.shields.io/badge/DSA-Practice-0891b2?style=flat-square&logo=github)](https://github.com/kkundantech/DSA) [![LeetCode solutions](https://img.shields.io/badge/LeetCode-Solutions-f59e0b?style=flat-square&logo=leetcode)](https://github.com/kkundantech/Leetcode-solution-Daily) [![NeetCode](https://img.shields.io/badge/NeetCode-Submissions-6366f1?style=flat-square)](https://github.com/kkundantech/neetcode-submissions)
 
 Explore my [DSA repository](https://github.com/kkundantech/DSA), [LeetCode solutions](https://github.com/kkundantech/Leetcode-solution-Daily) and [NeetCode submissions](https://github.com/kkundantech/neetcode-submissions).
 
-## 05 / Developer analytics
+## 05 / Developer telemetry
 
 <div align="center">
 
@@ -132,7 +134,23 @@ Explore my [DSA repository](https://github.com/kkundantech/DSA), [LeetCode solut
 
 [View my GitHub contribution history and repositories](https://github.com/kkundantech?tab=overview)
 
-## 06 / Contribution animation
+### Achievement telemetry
+
+[![GitHub trophies](https://github-profile-trophy.vercel.app/?username=kkundantech&theme=tokyonight&no-frame=true&column=4)](https://github.com/kkundantech)
+
+## 06 / Contribution universe
+
+[![Galaxy generation](https://github.com/kkundantech/kkundantech/actions/workflows/galaxy.yml/badge.svg)](https://github.com/kkundantech/kkundantech/actions/workflows/galaxy.yml)
+
+### 3D contribution city
+
+[View generated city artwork](https://github.com/kkundantech/kkundantech/tree/main/profile-3d-contrib)
+
+### Arcade / Pac-Man
+
+[View generated arcade animation](https://github.com/kkundantech/kkundantech/tree/arcade)
+
+### Snake animation
 
 [![Contribution snake workflow](https://github.com/kkundantech/kkundantech/actions/workflows/snake.yml/badge.svg)](https://github.com/kkundantech/kkundantech/actions/workflows/snake.yml)
 
@@ -141,7 +159,14 @@ Explore my [DSA repository](https://github.com/kkundantech/DSA), [LeetCode solut
   <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/kkundantech/kkundantech/output/snake.svg" />
 </picture>
 
-## 07 / Let's connect
+## 07 / Mission roadmap
+
+Learning roadmap: deepen backend system design, practice graph algorithms and concurrency, improve automated testing, and explore cloud deployment and CI/CD.
+
+## 08 / Establish connection
+
+[Portfolio source repository](https://github.com/kkundantech/Portfolio-kundan) · [Coding solutions](https://github.com/kkundantech/Leetcode-solution-Daily)
+
 
 <div align="center">
 
