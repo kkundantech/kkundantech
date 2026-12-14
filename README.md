@@ -11,6 +11,8 @@ B.Tech Computer Science & Engineering · Lovely Professional University
 [![Open to work](https://img.shields.io/badge/Open%20to%20work-Software%20Engineering-0d9488?style=flat-square)](mailto:mrkundankumar03@gmail.com)
 [![Email](https://img.shields.io/badge/Contact-Email-334155?style=flat-square)](mailto:mrkundankumar03@gmail.com)
 
+[Projects](#02--featured-engineering-work) · [Stack](#03--technology-stack) · [Algorithms](#04--algorithms--problem-solving) · [Activity](#05--developer-analytics) · [Contact](#07--lets-connect)
+
 </div>
 
 ## 01 / Engineering profile
@@ -87,6 +89,9 @@ flowchart LR
 
 ## 03 / Technology stack
 
+<img src="./assets/engineering-lab.svg" width="100%" alt="Animated conceptual engineering system map showing frontend, backend, databases and deployment" />
+
+
 <div align="center">
 
 ![Technology stack](https://skillicons.dev/icons?i=js,py,react,vite,nodejs,express,django,mongodb,postgres,redis,docker,nginx,git,github,githubactions&perline=8)
@@ -112,17 +117,16 @@ Explore my [DSA repository](https://github.com/kkundantech/DSA), [LeetCode solut
 
 <div align="center">
 
-![GitHub statistics](https://github-readme-stats.vercel.app/api?username=kkundantech&show_icons=true&theme=transparent&hide_border=true)
+<img width="55%" src="https://github-readme-stats.vercel.app/api?username=kkundantech&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub statistics" />
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kkundantech&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Language statistics" />
 
-![Language statistics](https://github-readme-stats.vercel.app/api/top-langs/?username=kkundantech&layout=compact&theme=transparent&hide_border=true)
-
-![Contribution streak](https://streak-stats.demolab.com?user=kkundantech&theme=transparent&hide_border=true)
+![Contribution streak](https://streak-stats.demolab.com?user=kkundantech&theme=tokyonight&hide_border=true)
 
 </div>
 
 <div align="center">
 
-![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=kkundantech&theme=github-compact&hide_border=true&area=true)
+![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=kkundantech&theme=tokyo-night&hide_border=true&area=true)
 
 </div>
 
