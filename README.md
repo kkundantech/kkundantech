@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-studio.svg" width="100%" alt="Kundan Kumar — animated engineering portfolio banner" />
+<img src="./assets/space-mission.svg" width="100%" alt="Kundan Kumar — animated astronaut space developer banner" />
 
 [![Typing introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1100&color=0891B2&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Backend+Engineering;Cloud+%26+DevOps;Build.+Solve.+Deploy.)](https://github.com/kkundantech)
 
