@@ -4,6 +4,8 @@
 
 [![Typing introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1100&color=0891B2&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Backend+Engineering;Cloud+%26+DevOps;Build.+Solve.+Deploy.)](https://github.com/kkundantech)
 
+**Building reliable web applications, backend systems and deployment pipelines.**
+
 B.Tech Computer Science & Engineering · Lovely Professional University
 
 [![Open to work](https://img.shields.io/badge/Open%20to%20work-Software%20Engineering-0d9488?style=flat-square)](mailto:mrkundankumar03@gmail.com)
@@ -13,20 +15,17 @@ B.Tech Computer Science & Engineering · Lovely Professional University
 
 ## 01 / Engineering profile
 
-```js
-const kundan = {
-  role: "Full-stack developer",
-  focus: ["Backend engineering", "System design", "DevOps"],
-  principles: ["Readable code", "Data integrity", "Reliable delivery"],
-  openTo: ["Software Engineer", "Backend Developer", "Full-Stack Developer"]
-};
-```
+I build full-stack applications with an emphasis on backend architecture, data integrity, practical algorithms and repeatable deployment. I'm open to entry-level software engineering roles.
 
-
-
-I build full-stack applications with an emphasis on backend architecture, data integrity, practical algorithms and repeatable deployment. I am seeking entry-level software engineering opportunities where I can contribute to reliable products and grow as an engineer.
+| Engineering focus | Applied in |
+| --- | --- |
+| Graph algorithms & concurrency | HostelSwap |
+| REST APIs & authentication | InternMatch |
+| Caching & container orchestration | CodeDrop |
 
 ## 02 / Featured engineering work
+
+<img src="./assets/project-showcase.svg" width="100%" alt="Four featured projects: HostelSwap MERN, InternMatch, CodeDrop and HostelSwap Django" />
 
 <table>
 <tr>
@@ -105,6 +104,8 @@ flowchart LR
 
 ## 04 / Algorithms & problem solving
 
+[![DSA practice](https://img.shields.io/badge/DSA-Practice-0891b2?style=flat-square&logo=github)](https://github.com/kkundantech/DSA) [![LeetCode solutions](https://img.shields.io/badge/LeetCode-Solutions-f59e0b?style=flat-square&logo=leetcode)](https://github.com/kkundantech/Leetcode-solution-Daily) [![NeetCode](https://img.shields.io/badge/NeetCode-Submissions-6366f1?style=flat-square)](https://github.com/kkundantech/neetcode-submissions)
+
 Explore my [DSA repository](https://github.com/kkundantech/DSA), [LeetCode solutions](https://github.com/kkundantech/Leetcode-solution-Daily) and [NeetCode submissions](https://github.com/kkundantech/neetcode-submissions).
 
 ## 05 / Developer analytics
@@ -137,6 +138,13 @@ Explore my [DSA repository](https://github.com/kkundantech/DSA), [LeetCode solut
 </picture>
 
 ## 07 / Let's connect
+
+<div align="center">
+
+[![Email me](https://img.shields.io/badge/EMAIL%20ME-0891b2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mrkundankumar03@gmail.com)
+[![Explore repositories](https://img.shields.io/badge/EXPLORE%20REPOSITORIES-172554?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kkundantech?tab=repositories)
+
+</div>
 
 Open to fresher software engineering roles, internships and technical collaborations.
 
