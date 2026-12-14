@@ -1,8 +1,8 @@
 <div align="center">
 
-# Kundan Kumar
+<img src="./assets/engineering-banner.svg" width="100%" alt="Kundan Kumar — animated engineering portfolio banner" />
 
-**Full-Stack Developer | Backend Engineering | Cloud & DevOps**
+[![Typing introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1100&color=0891B2&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Backend+Engineering;Cloud+%26+DevOps;Build.+Solve.+Deploy.)](https://github.com/kkundantech)
 
 B.Tech Computer Science & Engineering · Lovely Professional University
 
@@ -26,6 +26,12 @@ I build full-stack applications with an emphasis on backend architecture, data i
 
 ## Technical toolkit
 
+<div align="center">
+
+![Technology stack](https://skillicons.dev/icons?i=js,py,react,vite,nodejs,express,django,mongodb,postgres,redis,docker,nginx,git,github,githubactions&perline=8)
+
+</div>
+
 | Area | Technologies |
 | --- | --- |
 | Languages | JavaScript, Python |
@@ -40,6 +46,16 @@ I build full-stack applications with an emphasis on backend architecture, data i
 Explore my [DSA repository](https://github.com/kkundantech/DSA), [LeetCode solutions](https://github.com/kkundantech/Leetcode-solution-Daily) and [NeetCode submissions](https://github.com/kkundantech/neetcode-submissions).
 
 ## Developer activity
+
+<div align="center">
+
+![GitHub statistics](https://github-readme-stats.vercel.app/api?username=kkundantech&show_icons=true&theme=transparent&hide_border=true)
+
+![Language statistics](https://github-readme-stats.vercel.app/api/top-langs/?username=kkundantech&layout=compact&theme=transparent&hide_border=true)
+
+![Contribution streak](https://streak-stats.demolab.com?user=kkundantech&theme=transparent&hide_border=true)
+
+</div>
 
 [View my GitHub contribution history and repositories](https://github.com/kkundantech?tab=overview)
 
