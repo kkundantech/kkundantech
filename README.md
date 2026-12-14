@@ -171,11 +171,14 @@ Credential links are supplied in my resume.
 
 ### 3D contribution city
 
-[View generated city artwork](https://github.com/kkundantech/kkundantech/tree/main/profile-3d-contrib)
+![3D contribution city](./profile-3d-contrib/profile-night-rainbow.svg)
 
 ### Arcade / Pac-Man
 
-[View generated arcade animation](https://github.com/kkundantech/kkundantech/tree/arcade)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kkundantech/kkundantech/arcade/pacman-contribution-graph-dark.svg" />
+  <img alt="Animated Pac-Man contribution graph" src="https://raw.githubusercontent.com/kkundantech/kkundantech/arcade/pacman-contribution-graph.svg" />
+</picture>
 
 ### Snake animation
 
