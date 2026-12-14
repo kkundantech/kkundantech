@@ -11,20 +11,82 @@ B.Tech Computer Science & Engineering · Lovely Professional University
 
 </div>
 
-## About me
+## 01 / Engineering profile
+
+```js
+const kundan = {
+  role: "Full-stack developer",
+  focus: ["Backend engineering", "System design", "DevOps"],
+  principles: ["Readable code", "Data integrity", "Reliable delivery"],
+  openTo: ["Software Engineer", "Backend Developer", "Full-Stack Developer"]
+};
+```
+
+
 
 I build full-stack applications with an emphasis on backend architecture, data integrity, practical algorithms and repeatable deployment. I am seeking entry-level software engineering opportunities where I can contribute to reliable products and grow as an engineer.
 
-## Selected engineering projects
+## 02 / Featured engineering work
 
-| Project | Engineering focus |
-| --- | --- |
-| [HostelSwap — Django](https://github.com/kkundantech/Hostel-Room-Swap) | Graph-based room exchange, bounded DFS cycle detection, PostgreSQL transactions and role-based approvals |
-| [HostelSwap — MERN](https://github.com/kkundantech/Hostel-Room-Exchange-Multi-Party-Swap-Platform-MERN-Stack-College-UMS-) | Migration of an institutional exchange platform to Express and MongoDB |
-| [InternMatch](https://github.com/kkundantech/InternMatch) | Student and organization workflows, resume skill extraction and opportunity matching |
-| [CodeDrop](https://github.com/kkundantech/CODEDROP) | Containerized snippet sharing with Redis caching, PostgreSQL, Nginx and CI/CD |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Technical toolkit
+### [HostelSwap · MERN](https://github.com/kkundantech/Hostel-Room-Exchange-Multi-Party-Swap-Platform-MERN-Stack-College-UMS-)
+**Institutional room exchange platform**
+
+Graph-based matching, multi-party consent and policy-driven approvals.
+
+`React` `Express` `MongoDB` `DFS`
+
+</td>
+<td width="50%" valign="top">
+
+### [InternMatch](https://github.com/kkundantech/InternMatch)
+**Opportunity and talent matching**
+
+Resume skill extraction, candidate matching and role-based dashboards.
+
+`React` `Node.js` `MongoDB` `JWT`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### [CodeDrop](https://github.com/kkundantech/CODEDROP)
+**Containerized code sharing**
+
+REST API, Redis caching, reverse proxy and automated delivery.
+
+`Docker` `PostgreSQL` `Redis` `Nginx`
+
+</td>
+<td valign="top">
+
+### [HostelSwap · Django](https://github.com/kkundantech/Hostel-Room-Swap)
+**Transactional room allocation**
+
+Bounded cycle detection, row-level locking and atomic occupancy updates.
+
+`Django` `PostgreSQL` `Celery` `React`
+
+</td>
+</tr>
+</table>
+
+### Architecture spotlight · HostelSwap
+
+```mermaid
+flowchart LR
+ A[Student requests] --> B[Policy validation]
+ B --> C[Graph matching]
+ C --> D[Participant consent]
+ D --> E[Warden approval]
+ E --> F[Atomic room swap]
+```
+
+## 03 / Technology stack
 
 <div align="center">
 
@@ -41,11 +103,11 @@ I build full-stack applications with an emphasis on backend architecture, data i
 | Delivery | Docker, Docker Compose, Nginx, Git, GitHub Actions |
 | Engineering | REST APIs, authentication, graph algorithms, transaction design, automated testing |
 
-## Problem solving
+## 04 / Algorithms & problem solving
 
 Explore my [DSA repository](https://github.com/kkundantech/DSA), [LeetCode solutions](https://github.com/kkundantech/Leetcode-solution-Daily) and [NeetCode submissions](https://github.com/kkundantech/neetcode-submissions).
 
-## Developer activity
+## 05 / Developer analytics
 
 <div align="center">
 
@@ -57,9 +119,15 @@ Explore my [DSA repository](https://github.com/kkundantech/DSA), [LeetCode solut
 
 </div>
 
+<div align="center">
+
+![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=kkundantech&theme=github-compact&hide_border=true&area=true)
+
+</div>
+
 [View my GitHub contribution history and repositories](https://github.com/kkundantech?tab=overview)
 
-## Contribution animation
+## 06 / Contribution animation
 
 [![Contribution snake workflow](https://github.com/kkundantech/kkundantech/actions/workflows/snake.yml/badge.svg)](https://github.com/kkundantech/kkundantech/actions/workflows/snake.yml)
 
@@ -68,7 +136,7 @@ Explore my [DSA repository](https://github.com/kkundantech/DSA), [LeetCode solut
   <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/kkundantech/kkundantech/output/snake.svg" />
 </picture>
 
-## Connect
+## 07 / Let's connect
 
 Open to fresher software engineering roles, internships and technical collaborations.
 
